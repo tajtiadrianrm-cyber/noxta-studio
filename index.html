@@ -336,6 +336,7 @@ section{position:relative}
 .workx__links{display:flex;gap:30px;margin-top:30px;align-items:center;flex-wrap:wrap}
 .workx__url,.workx__study{display:inline-flex;align-items:center;gap:8px;font-family:var(--font-display);font-weight:600;text-transform:uppercase;font-size:.92rem;transition:gap .25s,opacity .2s}
 .workx__url{opacity:.85}.workx__url:hover{opacity:1}
+@media (max-width:359px){.workx__url{font-size:.78rem}} /* long domains (vintageoutboardengineparts.com) fit 320px phones */
 .workx__study{color:var(--accent)}.workx__study:hover{gap:14px}
 /* mobile / reduced-motion: no pin — stack the panels vertically */
 .workx.is-static{height:auto;overflow:visible}
@@ -672,7 +673,7 @@ html.is-loading{overflow:hidden}
           <p class="workx__quote">&ldquo;Now it looks as professional as I always pictured &mdash; thanks to Adrian&rsquo;s ideas and help.&rdquo;</p>
           <p class="workx__who">Alex &mdash; Owner</p>
           <div class="workx__links">
-            <a class="workx__url" href="https://voep.nl" target="_blank" rel="noopener">voep.nl</a>
+            <a class="workx__url" href="https://vintageoutboardengineparts.com/" target="_blank" rel="noopener">vintageoutboardengineparts.com</a>
             <a class="workx__study" href="work-voep.html">Read case study</a>
           </div>
         </div>
